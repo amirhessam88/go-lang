@@ -1,0 +1,25 @@
+# Binaries and build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories (if not using Go modules or if you want to explicitly ignore vendor)
+vendor/
+
+# Go workspace file (if applicable)
+go.work.sum
+
+# Ignore all compiled binaries, but not *.go files
+# This pattern ignores everything in all subdirectories, then re-includes .go files.
+# Use this with caution, as it can be overly broad.
+# */*
+# !**/*.go
+# !**/
